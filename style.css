@@ -155,22 +155,27 @@ header .nav-items {
 
 /* Qualities style */
 
+
 .qualities > .container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 2rem;
 }
+
 .qualitie-card {
   text-align: center;
   background-color:#f8f9fa;
   border-radius: 5px;
   padding: 1rem;
+
   transition: box-shadow 0.5s ease;
 
 }
+
 .qualitie-card:hover {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
+
 
 .qualitie-card .qualitie-title {
   font-size : 1.125rem;
@@ -205,3 +210,5 @@ height: 300px;
   object-fit: cover;
  
 }
+
+
