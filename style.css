@@ -30,6 +30,7 @@ body {
   padding: 1rem 2rem;
   border-radius: 5px;
   transition: all 0.5s ease;
+  cursor: pointer;
 }
 
 .btn-primary:hover {
@@ -295,4 +296,51 @@ height: 300px;
 .team-member .member-socials a:hover {
   color: #0673bc;
   background-color: #f8f9fa;
+}
+/* Contact styles */
+.contact {
+  background-color: #f8f9fa;
+}
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.contact-form .form-message {
+  grid-column: 1 / span 2;
+}
+
+.contact-form input,
+.contact-form textarea {
+  font-family: inherit;
+  padding:1rem;
+  width: 100%;
+  border:none;
+}
+
+.contact-form .btn-primary {
+  grid-column: 1 / span 2;
+}
+/* Footer styles */
+footer {
+  color: #fff;
+  background-color: #212529;
+  padding: 1.25rem 0;
+}
+footer> .container {
+  display:flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+footer .social-items {
+  list-style: none;
+  display: flex;
+  gap: 0.75rem;
+}
+footer .social-items .social-link {
+  text-decoration: none;
+  color: #fff;
+
 }
